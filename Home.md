@@ -18,10 +18,11 @@ A modernization project for the legacy AICC system
 # APPV1
 - Redis Sorted Set
 
-동작 | 설명
+Operation | Description
 -- | --
-zadd(key, {value: score}) | 값과 우선순위(score)를 큐에 추가
-zpopmin(key, count=1) | 우선순위가 가장 높은 값을 꺼냄 (score가 가장 작은 항목)
+zadd(key, {value: score}) | Adds values with their associated priorities (scores) to the queue
+zpopmin(key, count=1) | Retrieves the item with the highest priority (i.e., the lowest score)
+
 
 
 
