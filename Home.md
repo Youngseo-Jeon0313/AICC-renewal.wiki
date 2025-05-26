@@ -33,7 +33,7 @@ zpopmin(key, count=1) | Retrieves the item with the highest priority (i.e., the 
 
 ## TO-BE
 ### APPV2
-<img width="877" alt="image" src="https://github.com/user-attachments/assets/88a19be7-aad8-4171-bb16-d053e17603fb" />
+![image](https://github.com/user-attachments/assets/f975cb51-c7a5-4158-8144-883527ed7406)
 
 
 
